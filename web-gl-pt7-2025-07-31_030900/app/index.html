@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+    <head>
+    <title>Web GL</title>
+    <meta charset="utf-8">
+    <style>
+        canvas{
+/*            background-color:black; */
+            position: absolute;
+            z-index: -10;
+        }  
+        body{
+/*            background-color: purple;*/
+            margin:0;
+            padding:0;
+            height:100vh;
+        }
+        
+    
+    </style>
+    </head>
+<body>
+
+<!--
+Background Layer
+The background layer of your drawing should consist of an HTML canvas with a 2D rendering context. The canvas should occupy the full width and height of the browser window, updated accordingly if the browser is resized. Continue to explore drawing techniques from recent weeks in your 2D canvas script, being sensitive to how processor-intensive it is; your background layer can be animated but this is not required. Because this is the background of your drawing, it should set the context for whatever you do in the foreground layer.
+
+Foreground Layer
+Using three.js, create a WebGL scene that animates 3D geometry in the foreground layer of your drawing. The object you create should be more complex than one of the three.js shape primitives. As such, you may choose to create your mesh with 3D graphics software, such as the three.js editor. It’s also possible to create more complex forms by combining shape primitives in three.js. A third option is to adapt from an existing 2D image or 3D model. The foreground layer should include at least one 3D model, material, lighting, and animation.
+-->
+    <canvas id="canvas"></canvas>
+    <script src="three.min.js"></script>
+    <script src="background.js"></script>
+    
+<!--    <script src="js/OrbitControls.js"></script>-->
+    </body>
+</html>
